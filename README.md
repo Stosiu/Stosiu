@@ -9,9 +9,9 @@
 
 <table>
   <tr>
-    <td align="center" width="180"><a href="https://getaperi.com"><img src="./assets/aperi.png" alt="Aperi" width="64" height="64"><br><b>Aperi</b></a></td>
-    <td align="center" width="180"><a href="https://www.yournexthome.app"><img src="./assets/yournexthome.png" alt="Your Next Home" width="64" height="64"><br><b>Your Next Home</b></a></td>
-    <td align="center" width="180"><a href="https://www.saudiventurehub.com"><img src="./assets/saudi-venture-hub.png" alt="Saudi Venture Hub" width="64" height="64"><br><b>Saudi Venture Hub</b></a></td>
+    <td align="center" width="180"><a href="https://getaperi.com"><img src="./assets/aperi.png" alt="Aperi" width="64" height="64"><br><b>Aperi</b></a><br><sub>Daily question app for couples</sub></td>
+    <td align="center" width="180"><a href="https://www.yournexthome.app"><img src="./assets/yournexthome.png" alt="Your Next Home" width="64" height="64"><br><b>Your Next Home</b></a><br><sub>Interactive 3D property viewer for real estate developers</sub></td>
+    <td align="center" width="180"><a href="https://www.saudiventurehub.com"><img src="./assets/saudi-venture-hub.png" alt="Saudi Venture Hub" width="64" height="64"><br><b>Saudi Venture Hub</b></a><br><sub>Company setup and growth for European businesses in Saudi Arabia</sub></td>
   </tr>
 </table>
 
